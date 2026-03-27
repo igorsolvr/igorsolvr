@@ -1,16 +1,51 @@
-## Hi there 👋
+# Igor Oliveira
 
-<!--
-**igorsolvr/igorsolvr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**`Data Analyst`**
 
-Here are some ideas to get you started:
+Sou um profissional em transição de carreira para a área de Dados, atualmente cursando Análise de Dados na EBAC (Escola Britânica de Artes Criativas e Tecnologia), com foco no desenvolvimento de competências técnicas voltadas à coleta, tratamento, análise e visualização de dados para suporte à tomada de decisão.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🤖 Linguagens e Tecnologias
+
+<img 
+    align="left" 
+    alt="Python"
+    title="Python" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg"
+/>
+<img 
+    align="left" 
+    alt="SQL" 
+    title="SQL"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg"
+/>
+<img
+    align="left" 
+    alt="Spark" 
+    title="Spark"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachespark/apachespark-original.svg"
+/>
+<img
+    align="left" 
+    alt="Spark" 
+    title="Spark"
+    width="30px" 
+    style="padding-right: 10px;"       
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pycharm/pycharm-original.svg"
+/>
+<img
+    align="left" 
+    alt="Spark" 
+    title="Spark"
+    width="30px" 
+    style="padding-right: 10px;"       
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" 
+/>
+  
