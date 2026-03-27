@@ -1,6 +1,6 @@
 # Igor Oliveira
 
-**`Data Analyst`**
+**📊`Data Analyst`**
 
 Sou um profissional em transição de carreira para a área de Dados, atualmente cursando Análise de Dados na EBAC (Escola Britânica de Artes Criativas e Tecnologia), com foco no desenvolvimento de competências técnicas voltadas à coleta, tratamento, análise e visualização de dados para suporte à tomada de decisão.
 
