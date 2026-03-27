@@ -6,7 +6,7 @@ Sou um profissional em transição de carreira para a área de Dados, atualmente
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+### 💻 Linguagens e Tecnologias
 
 <img 
     align="left" 
